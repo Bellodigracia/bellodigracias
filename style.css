@@ -1,0 +1,144 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    padding: 20px;
+    background: linen;
+}
+h1{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 20px;
+    color: brown;
+}
+.projets{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.carte{
+    margin-top: 20px;
+    background: #f0f0f0;
+    padding: 20px;
+    max-width: 350px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    transform: transform 0.25s;
+    text-align: center;
+    border-radius: 10px;
+}
+.carte:hover{
+    transform: translateY(-10px);
+}
+a{
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px;
+    font-weight: 400;
+    margin-top: 10px;
+    color:whitesmoke;
+    background: green;
+    font-family: arial, sans-serif;
+    border-radius: 5px;
+}
+a:hover{
+    opacity: 0.9;
+
+}
+h2{
+    margin: 10px;
+}
+p{
+    color: #333;
+    margin: 10px;
+}
+img{
+    width: 150px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 50%;
+    object-fit: cover;
+    height: 150px;
+    border: 2px solid green;
+}
+.menu{
+    top: 0;
+    position: sticky;
+    z-index: 10;
+    background: linen;
+    display: flex;
+    justify-content: left;
+    gap: 24px;
+    padding: 16px 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ddd;
+}
+.menu a{
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    background: none;
+    padding: 0;
+    margin: 0;
+}
+.menu a:hover{
+    color: green;
+}
+.contact{
+    max-width: 400px;
+    margin: 40px auto;
+    text-align: center;
+}
+.contact form{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: left;
+}
+.contact input,
+.contact textarea{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+}
+.contact input:focus,
+.contact textarea:focus{
+    border-color: green;
+    outline: none;
+}
+.contact button{
+    margin-top: 10px;
+    padding: 12px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.contact button:hover{
+    opacity: 0.9;
+}
+.apropos{
+    max-width: 600px;
+    margin: 40px auto;
+    text-align: center;
+}
+.competences{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 16px;
+}
+.competences li{
+    background: green;
+    color: whitesmoke;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+    
